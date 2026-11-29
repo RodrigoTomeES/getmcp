@@ -1,13 +1,13 @@
 {
-  "syncedAt": "2026-11-28T14:58:08.892Z",
+  "syncedAt": "2026-11-29T14:57:49.199Z",
   "syncMode": "incremental",
-  "totalEntries": 74788,
-  "updatedEntries": 1679,
-  "removedEntries": 24,
-  "enrichedWithGitHub": 1059,
-  "withMetrics": 1078,
+  "totalEntries": 75515,
+  "updatedEntries": 1818,
+  "removedEntries": 13,
+  "enrichedWithGitHub": 1155,
+  "withMetrics": 1195,
   "sources": [
     "official"
   ],
-  "duration": "202.9s"
+  "duration": "237.7s"
 }
